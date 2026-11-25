@@ -1,0 +1,63 @@
+{
+  "site": "https://sherubhaigames.online",
+  "updated": "2026-11-25",
+  "disclaimer": "Unofficial open-reference index. Not affiliated with Skorax, ONLYTECH SOLUTIONS, ZGen, Astrocade, or Google Play.",
+  "games": [
+    {
+      "name": "Sheru Bhai Life Simulator Game",
+      "developer": "Skorax",
+      "package_id": "com.Skorax.SheruBhaiGame",
+      "platforms": ["Android (Google Play)", "Windows (Google Play Games on PC)"],
+      "offline_supported": true,
+      "official_urls": {
+        "android": "https://play.google.com/store/apps/details?id=com.Skorax.SheruBhaiGame",
+        "windows": "https://play.google.com/pc-store/games/details?id=com.Skorax.SheruBhaiGame"
+      },
+      "guide_url": "https://sherubhaigames.online/life-simulator",
+      "updates_url": "https://sherubhaigames.online/updates",
+      "store_listed_update_features": [
+        "Royal Convoy",
+        "Money Helicopter",
+        "Iron Suit",
+        "Shop",
+        "Football"
+      ]
+    },
+    {
+      "name": "Sheru Bhai Aura: Royal City",
+      "developer": "ONLYTECH SOLUTIONS",
+      "package_id": "com.ot.sheru.bhai.aura.game",
+      "platforms": ["Android (Google Play)"],
+      "official_urls": {
+        "android": "https://play.google.com/store/apps/details?id=com.ot.sheru.bhai.aura.game"
+      },
+      "guide_url": "https://sherubhaigames.online/aura-royal-city"
+    },
+    {
+      "name": "Sheru Bhai Wala Game",
+      "developer": "ONLYTECH SOLUTIONS",
+      "package_id": "separate_onlytech_listing",
+      "platforms": ["Android (Google Play)"],
+      "guide_url": "https://sherubhaigames.online/vs-wala-game"
+    },
+    {
+      "name": "Sheru Bhai Game Real Seru King",
+      "developer": "ZGen",
+      "package_id": "com.zgen.serubhaikagame.sherubhaigame",
+      "platforms": ["Android (Google Play)"],
+      "official_urls": {
+        "android": "https://play.google.com/store/apps/details?id=com.zgen.serubhaikagame.sherubhaigame"
+      },
+      "guide_url": "https://sherubhaigames.online/vs-wala-game"
+    },
+    {
+      "name": "Sheru Bhai: Luxury Life",
+      "developer": "itz_me1234",
+      "platform": "Astrocade (Web Browser)",
+      "official_urls": {
+        "browser": "https://www.astrocade.com/games/sheru-bhai-luxury-life/01M74D4K3HGVX9NAX630CR9TNA"
+      },
+      "guide_url": "https://sherubhaigames.online/online"
+    }
+  ]
+}
