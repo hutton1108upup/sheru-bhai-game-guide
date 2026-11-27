@@ -1,6 +1,7 @@
 {
   "site": "https://sherubhaigames.online",
-  "updated": "2026-11-25",
+  "verified_at": "2026-11-27",
+  "source": "Google Play Store & Astrocade official listings",
   "disclaimer": "Unofficial open-reference index. Not affiliated with Skorax, ONLYTECH SOLUTIONS, ZGen, Astrocade, or Google Play.",
   "games": [
     {
@@ -9,6 +10,13 @@
       "package_id": "com.Skorax.SheruBhaiGame",
       "platforms": ["Android (Google Play)", "Windows (Google Play Games on PC)"],
       "offline_supported": true,
+      "store_metrics": {
+        "downloads": "5M+",
+        "rating": 4.7,
+        "reviews": "26.8K",
+        "last_updated": "2026-11-23",
+        "verified_at": "2026-11-27"
+      },
       "official_urls": {
         "android": "https://play.google.com/store/apps/details?id=com.Skorax.SheruBhaiGame",
         "windows": "https://play.google.com/pc-store/games/details?id=com.Skorax.SheruBhaiGame"
@@ -28,6 +36,13 @@
       "developer": "ONLYTECH SOLUTIONS",
       "package_id": "com.ot.sheru.bhai.aura.game",
       "platforms": ["Android (Google Play)"],
+      "store_metrics": {
+        "downloads": "1M+",
+        "rating": 4.4,
+        "reviews": "2.73K",
+        "last_updated": "2026-11-17",
+        "verified_at": "2026-11-27"
+      },
       "official_urls": {
         "android": "https://play.google.com/store/apps/details?id=com.ot.sheru.bhai.aura.game"
       },
@@ -45,10 +60,14 @@
       "developer": "ZGen",
       "package_id": "com.zgen.serubhaikagame.sherubhaigame",
       "platforms": ["Android (Google Play)"],
+      "store_metrics": {
+        "last_updated": "2026-11-22",
+        "verified_at": "2026-11-27"
+      },
       "official_urls": {
         "android": "https://play.google.com/store/apps/details?id=com.zgen.serubhaikagame.sherubhaigame"
       },
-      "guide_url": "https://sherubhaigames.online/vs-wala-game"
+      "guide_url": "https://sherubhaigames.online/real-seru-king"
     },
     {
       "name": "Sheru Bhai: Luxury Life",

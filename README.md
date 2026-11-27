@@ -11,12 +11,14 @@ Because "Sheru Bhai" originated as a viral AI white-lion character on Instagram 
 
 ## Verified Sheru Bhai Game Entities (`data/games-index.json`)
 
-| Game Title | Developer / Platform | Verified Package ID / Source | Highlights |
+> **Official Store Snapshot Verified:** November 27, 2026 (Google Play & Astrocade)
+
+| Game Title | Developer / Platform | Verified Package ID / Source | Verified Store Metrics & Highlights |
 | :--- | :--- | :--- | :--- |
-| **Sheru Bhai Life Simulator Game** | Skorax (Android + Windows) | `com.Skorax.SheruBhaiGame` | 1M+ downloads; Royal Hill gold mansion, wardrobe, gold Royal Phone, bikes & weapons, Money Throw, offline play, official [Google Play Games on PC](https://sherubhaigames.online/pc) |
-| **Sheru Bhai Aura: Royal City** | ONLYTECH SOLUTIONS (Android) | `com.ot.sheru.bhai.aura.game` | 100K+ downloads; urban city driving, luxury cars, motorcycles, helicopters & armed/machine-gun vehicles ([Guide](https://sherubhaigames.online/aura-royal-city)) |
+| **Sheru Bhai Life Simulator Game** | Skorax (Android + Windows) | `com.Skorax.SheruBhaiGame` | **5M+ downloads • 4.7★ (~26.8K reviews) • Updated Nov 23, 2026**; Royal Hill gold mansion, wardrobe, gold Royal Phone, bikes & weapons, Money Throw, offline play, official [Google Play Games on PC](https://sherubhaigames.online/pc) |
+| **Sheru Bhai Aura: Royal City** | ONLYTECH SOLUTIONS (Android) | `com.ot.sheru.bhai.aura.game` | **1M+ downloads • 4.4★ (~2.73K reviews) • Updated Nov 17, 2026**; urban city driving, luxury cars, motorcycles, helicopters & armed/machine-gun vehicles ([Guide](https://sherubhaigames.online/aura-royal-city)) |
 | **Sheru Bhai Wala Game** | ONLYTECH SOLUTIONS (Android) | Separate ONLYTECH Play Store listing | Standalone Play Store app under a different package ID from *Aura: Royal City* ([Comparison](https://sherubhaigames.online/vs-wala-game)) |
-| **Sheru Bhai Game Real Seru King** | ZGen (Android) | `com.zgen.serubhaikagame.sherubhaigame` | Separate Android title featuring Mini Sheru, car auctions, and story missions |
+| **Sheru Bhai Game Real Seru King** | ZGen (Android) | `com.zgen.serubhaikagame.sherubhaigame` | **Updated Nov 22, 2026**; separate Android title featuring Mini Sheru, car auctions, and story missions ([ZGen Guide](https://sherubhaigames.online/real-seru-king)) |
 | **Sheru Bhai: Luxury Life** | `itz_me1234` on Astrocade (Web) | Browser game on Astrocade | Independent 3D browser fan game (no download; separate from Skorax's Android build) ([Online Options](https://sherubhaigames.online/online)) |
 
 See [`data/games-index.json`](data/games-index.json) for the machine-readable JSON dataset.
@@ -48,10 +50,14 @@ See [`data/games-index.json`](data/games-index.json) for the machine-readable JS
 | **3D Island Map Guide** | [sherubhaigames.online/map](https://sherubhaigames.online/map) | `sheru bhai game map`, landmarks, Royal Hill, downtown & coastal routes |
 | **System Requirements & Helper** | [sherubhaigames.online/system-requirements](https://sherubhaigames.online/system-requirements) | `sheru bhai game system requirements`, pre-install Android compatibility helper |
 | **Android Lag Fix** | [sherubhaigames.online/lag-fix](https://sherubhaigames.online/lag-fix) | `sheru bhai game lag fix`, `lag while driving`, Android troubleshooting |
-| **Origin & Meme History** | [sherubhaigames.online/who-is-sheru-bhai](https://sherubhaigames.online/who-is-sheru-bhai) | `who is sheru bhai`, viral white lion Reels/Shorts origin |
+| **Not Loading & Black Screen Fix** | [sherubhaigames.online/not-loading](https://sherubhaigames.online/not-loading) | `sheru bhai game not loading`, black screen, cache-first 7-step Android fix |
+| **ZGen Real Seru King Guide** | [sherubhaigames.online/real-seru-king](https://sherubhaigames.online/real-seru-king) | `sheru bhai game real seru king`, `real sheru king`, Mini Sheru & car auctions |
+| **Games Like Sheru Bhai** | [sherubhaigames.online/games-like-sheru-bhai](https://sherubhaigames.online/games-like-sheru-bhai) | `games like sheru bhai`, verified Desi 3D sandboxes (`Indian Bikes Driving 3D`, `Indian Heavy Driver`) |
+| **Origin & Meme History** | [sherubhaigames.online/who-is-sheru-bhai](https://sherubhaigames.online/who-is-sheru-bhai) | `who is sheru bhai`, viral white lion Reels/Shorts origin & scene matcher |
 
 ### Hindi Guides (हिन्दी)
 - **Hindi Hub:** [https://sherubhaigames.online/hi](https://sherubhaigames.online/hi) (`शेरू भाई गेम`)
+- **Hindi Cheat Codes & Royal Phone:** [https://sherubhaigames.online/hi/cheat-codes](https://sherubhaigames.online/hi/cheat-codes) (`शेरू भाई गेम चीट कोड`)
 - **Hindi Download Guide:** [https://sherubhaigames.online/hi/download](https://sherubhaigames.online/hi/download)
 - **Hindi Version Comparison:** [https://sherubhaigames.online/hi/vs-wala-game](https://sherubhaigames.online/hi/vs-wala-game)
 
