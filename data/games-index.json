@@ -1,7 +1,7 @@
 {
   "site": "https://sherubhaigames.online",
-  "verified_at": "2026-11-27",
-  "source": "Google Play Store & Astrocade official listings",
+  "verified_at": "2026-12-01",
+  "source": "Google Play Store, Astrocade & PlayDrop official listings",
   "disclaimer": "Unofficial open-reference index. Not affiliated with Skorax, ONLYTECH SOLUTIONS, ZGen, Astrocade, or Google Play.",
   "games": [
     {
@@ -70,11 +70,30 @@
       "guide_url": "https://sherubhaigames.online/real-seru-king"
     },
     {
+      "name": "Sheru Game: Sherubhai Life 3D",
+      "developer": "Digital Operation",
+      "package_id": "com.dop.sherubhai.game.seru.saru",
+      "platforms": ["Android (Google Play)"],
+      "official_urls": {
+        "android": "https://play.google.com/store/apps/details?id=com.dop.sherubhai.game.seru.saru"
+      },
+      "guide_url": "https://sherubhaigames.online/sherubhai-life-3d"
+    },
+    {
       "name": "Sheru Bhai: Luxury Life",
       "developer": "itz_me1234",
       "platform": "Astrocade (Web Browser)",
       "official_urls": {
         "browser": "https://www.astrocade.com/games/sheru-bhai-luxury-life/01M74D4K3HGVX9NAX630CR9TNA"
+      },
+      "guide_url": "https://sherubhaigames.online/online"
+    },
+    {
+      "name": "Sheru Bhai Rich Life 3D",
+      "developer": "@tuljabhawaanee",
+      "platform": "PlayDrop.ai (Web Browser)",
+      "official_urls": {
+        "browser": "https://playdrop.ai/@tuljabhawaanee/sheru-bhai-rich-life-3d"
       },
       "guide_url": "https://sherubhaigames.online/online"
     }
